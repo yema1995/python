@@ -754,7 +754,7 @@ function deskStats(s){
 }
 function deskDraw(m){
  const frame=$('#deskPlot');if(!frame||tab!=0)return;
- const w=Math.round(frame.clientWidth),h=Math.round(frame.clientHeight);if(!w||!h||!c)return;
+ const w=Math.round(frame.clientWidth),h=Math.round(frame.clientHeight);if(!w||!h)return;
  let lines=m.lines.filter(s=>s.points.length),dual=lines.length==2&&(lines[0].unit!=lines[1].unit||lines[0].freq!=lines[1].freq),tiny=w<560;
  if(!lines.length){frame.innerHTML='<div class="nodata">'+(m.from>m.to?'开始日期需早于或等于结束日期。':m.diffOn?'当前区间没有同日数据，可扩大区间或切换到原值。':'当前区间暂无数据，请调整日期。')+'</div>';return}
  let times=uniq(lines.flatMap(s=>s.points.map(p=>p[0]))).sort(),t0=stamp(times[0]),t1=stamp(times.at(-1)),monthly=lines.every(s=>s.freq=='月');
