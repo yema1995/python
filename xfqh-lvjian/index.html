@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>XFQH 氯碱 · 访问测试</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f3;color:#193e37;font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}main{width:min(100%,520px);margin:0 auto;padding:10vh 22px 40px}header{font-weight:600;letter-spacing:1px;color:#12695d}article{margin-top:22px;border-radius:20px;background:white;padding:28px 24px;box-shadow:0 10px 40px #17362d0d}svg{display:block;width:52px;color:#15745e}h1{font-size:26px;margin:17px 0 6px}p{margin:0;color:#526960}dl{margin:22px 0 0}dl div{display:flex;justify-content:space-between;padding:15px 0;border-top:1px solid #e8eee8}dt{color:#536960}dd{margin:0;font-weight:600;color:#15614e}footer{font-size:14px;color:#5a726b;margin:18px 5px}
+</style>
+</head>
+<body><main>
+<header>XFQH　/　氯碱</header>
+<article>
+<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#e1f4eb"/><path d="M13 24l7 7 15-15" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+<h1 id="state">网页可以打开</h1>
+<p>这是 PVC 产业链看板的访问测试页。</p>
+<dl><div><dt>网页连接</dt><dd>正常</dd></div><div><dt>打开方式</dt><dd id="mode">未知</dd></div><div><dt>本地解密支持</dt><dd id="compat">未检测</dd></div></dl>
+</article><footer>此页仅在本机检查浏览器功能，不需要输入账号或密码。正式看板尚未上线。</footer>
+</main><script>
+(function(){
+var wx=/MicroMessenger/i.test(navigator.userAgent);
+document.getElementById("mode").textContent=wx?"微信内置浏览器":"普通浏览器";
+if(wx)document.getElementById("state").textContent="微信可以打开此页";
+document.getElementById("compat").textContent=!!(window.crypto&&crypto.subtle&&window.TextEncoder&&window.TextDecoder)?"支持":"需更新浏览器";
+})();
+</script></body></html>
